@@ -14,4 +14,9 @@ test_cases:
     GV60_LIGHTS_CODE: 0
   response: |-
     778100B62BC10030C0C
+    778211000200000AAAA
+- expected_values:
+    GV60_LIGHTS_CODE: 0
+  response: |-
+    778100B62BC10030C0C
     778211000201000AAAA
