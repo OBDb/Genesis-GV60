@@ -1,0 +1,12 @@
+command_id: 770.778.22BC10|fc=1
+test_cases:
+- expected_values:
+    GV60_LIGHTS_CODE: 12
+  response: |-
+    778100B62BC10030C0C
+    7782110C0000000AAAA
+- expected_values:
+    GV60_LIGHTS_CODE: 12
+  response: |-
+    778100B62BC10030C0C
+    7782110C0200000AAAA
